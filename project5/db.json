@@ -1,0 +1,15 @@
+{
+  "books": [
+    {
+      "title": "1",
+      "author": "1",
+      "ISBN": "1",
+      "price": 1,
+      "img": "",
+      "description": "",
+      "isExist": false,
+      "id": "hT3vs-Y-75o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
